@@ -26,8 +26,7 @@ Our backend will be implemented using Blockchain technology. We will be updating
 # Table of Contents
 * xxxxx
 
-
-
-  
+# Deliverables
+  [Organization Chart]
 
 
