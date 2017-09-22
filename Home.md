@@ -27,4 +27,4 @@ Our backend will be implemented using Blockchain technology. We will be updating
 * xxxxx
 
 # Deliverables
-* Organization Chart - [[wiki-images.ORG chart.pdf]]
+* [Organization Chart](https://github.com/tylerku/moi/blob/master/wiki-images/ORG%20chart.pdf)
