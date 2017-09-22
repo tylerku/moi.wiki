@@ -18,9 +18,13 @@ We are building mobile app (iOS) that verifies you the user is who they say they
 * phone number
 * address
 * social security number
-* birthday, and whatever else you can help us think of. 
+* birthday
+* whatever else you can help us think of.
+
+Our backend will be implemented using Blockchain technology. We will be updating this section on the block chain more as weeks go by. The app will verify with tokens to the blockchain to securely retrieve the different forms of identification.  
 
 # Table of Contents
+* xxxxx
 
 
 
