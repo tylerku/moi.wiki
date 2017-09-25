@@ -1,1 +1,1 @@
-![Org Chart](moi/wiki-images/ORG chart.pdf)
+![Org Chart](https://github.com/tylerku/moi/blob/master/wiki-images/ORG%20chart.pdf)
