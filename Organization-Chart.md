@@ -1,1 +1,1 @@
-![Org Chart](https://moiapp.slack.com/files/U74D0ATTJ/F785R3EBH/org_chart.pdf)
+![Org Chart](https://files.slack.com/files-pri/T756NJD6H-F785R3EBH/org_chart.pdf)
