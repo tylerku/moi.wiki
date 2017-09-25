@@ -1,1 +1,1 @@
-![Org Chart](https://slack-files.com/T756NJD6H-F785R3EBH-f06291e0a6)
+![](https://slack-files.com/T756NJD6H-F785R3EBH-f06291e0a6)![Org Chart](https://slack-files.com/T756NJD6H-F785R3EBH-f06291e0a6)
