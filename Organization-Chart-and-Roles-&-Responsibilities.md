@@ -1,7 +1,5 @@
 [Organization Chart](https://github.com/tylerku/moi/blob/master/wiki-images/ORG%20chart.pdf)
 
-![org chart](https://github.com/tylerku/moi/blob/master/wiki-images/ORG%20chart.pdf)
-
 ## Roles & Responsibilities
 
 ### Chief Architect
