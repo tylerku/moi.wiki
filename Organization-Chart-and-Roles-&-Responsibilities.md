@@ -1,5 +1,6 @@
 [Organization Chart](https://github.com/tylerku/moi/blob/master/wiki-images/ORG%20chart.pdf)
-![org chart](https://drive.google.com/open?id=0Bw-kj20BvVszOFhjRF9wNjd2V1U)
+
+
 
 ## Roles & Responsibilities
 
@@ -22,3 +23,4 @@ Oversees the security analyses and mitigations of the project. Works with the Ch
 
 ### QA
 Oversees the reliability and functionality of the project by creating/overseeing testing of the project. Works with the Chief Architect to define the project's programming style and criteria for code reviews. Responsible for ensuring tests adequately cover the code they are testing.
+![org chart](file:///Users/jazz/Desktop/ORG%20chart.pdf)
