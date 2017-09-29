@@ -1,6 +1,6 @@
 # Moi Requirements Document
 
-* Jazmyne Carlson
+* Jasmyne Carson
 * Cole Fox
 * Ty Udy
 * Trevor Renshaw
