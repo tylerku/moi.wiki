@@ -14,6 +14,8 @@ Creates the project's mobile interface. Makes UX decisions on the way informatio
 * *-Ty Udy*
 
 ### Data Science
+Implement facial recognition feature in iOS app as well as the driver's license scanner. Think of ways that machine learning can be used to increase speed on the backend and ease of use on the front end. 
+* *-Ty Udy*
 
 ### Tools
 Creates any interfaces/tools needed for the project or for interacting with 3rd party technology.
