@@ -28,3 +28,4 @@ Our backend will be implemented using Blockchain technology. We will be updating
 
 # Deliverables
 * [Organization Chart](https://github.com/tylerku/moi/blob/master/wiki-images/ORG%20chart.pdf)
+* [Roles and Responsibilities](https://github.com/tylerku/moi/wiki/Organization-Chart-and-Roles-&-Responsibilities)
