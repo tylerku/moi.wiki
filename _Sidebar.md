@@ -1,1 +1,1 @@
-![](http://tylerku.github.io/img/portfolio/bally.png)
+![](file:///Users/tyudy/Desktop/Screen%20Shot%202017-10-07%20at%2011.27.31%20PM.png)
