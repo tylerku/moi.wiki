@@ -1,1 +1,1 @@
-[[/wiki-images/Pert Chart - Moi.pdf|Gantt Chart]]
+[[/moi/wiki-images/Pert Chart - Moi.pdf|Gantt Chart]]
