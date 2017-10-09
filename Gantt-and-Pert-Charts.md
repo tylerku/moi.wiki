@@ -1,1 +1,1 @@
-[[moi/wiki-images/Pert Chart - Moi.pdf|Gantt Chart]]
+[[https://github.com/tylerku/moi/blob/master/wiki-images/Pert%20Chart%20-%20Moi.pdf|Gantt Chart]]
