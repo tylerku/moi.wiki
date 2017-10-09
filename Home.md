@@ -30,4 +30,4 @@ Our backend will be implemented using Blockchain technology. We will be updating
 * [Organization Chart](https://github.com/tylerku/moi/blob/master/wiki-images/ORG%20chart.pdf)
 * [Roles and Responsibilities](https://github.com/tylerku/moi/wiki/Organization-Chart-and-Roles-&-Responsibilities)
 * [Gantt Chart](https://github.com/tylerku/moi/blob/master/wiki-images/Moi.pdf)
-* [Pert Chart](https://www.lucidchart.com/documents/edit/6dd0a356-5f8b-4916-a001-2a764cf9f471?shared=true&)
+* [Pert Chart](https://github.com/tylerku/moi/blob/master/wiki-images/Pert%20Chart%20-%20Moi.pdf)
