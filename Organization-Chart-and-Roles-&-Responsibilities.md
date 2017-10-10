@@ -1,5 +1,4 @@
-## Organization Chart
-![Org chart](https://github.com/tylerku/moi/blob/master/wiki-images/Blank%20Diagram%20-%20Page%201.jpeg)
+[Organization Chart](https://github.com/tylerku/moi/blob/master/wiki-images/ORG%20chart.pdf)
 
 ## Roles & Responsibilities
 
