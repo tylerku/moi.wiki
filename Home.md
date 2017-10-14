@@ -31,3 +31,4 @@ Our backend will be implemented using Blockchain technology. We will be updating
 * [Roles and Responsibilities](https://github.com/tylerku/moi/wiki/Organization-Chart-and-Roles-&-Responsibilities)
 * [Gantt Chart](https://github.com/tylerku/moi/blob/master/wiki-images/Moi.pdf)
 * [Pert Chart](https://github.com/tylerku/moi/blob/master/wiki-images/Pert%20Chart%20-%20Moi.pdf)
+* [Architectural Doc](https://github.com/tylerku/moi/wiki/Architectural-Doc)
