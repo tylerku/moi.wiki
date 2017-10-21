@@ -32,3 +32,4 @@ Our backend will be implemented using Blockchain technology. We will be updating
 * [Gantt Chart](https://github.com/tylerku/moi/blob/master/wiki-images/Moi.pdf)
 * [Pert Chart](https://github.com/tylerku/moi/blob/master/wiki-images/Pert%20Chart%20-%20Moi.pdf)
 * [Architectural Doc](https://github.com/tylerku/moi/wiki/Architectural-Doc)
+* [Test Plan and Specification](wiki-images/test_plan.pdf "Test Plan and Specification")
