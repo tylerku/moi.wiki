@@ -1,4 +1,5 @@
 # UI
+The mobile app will be an interface written for the underlying technology, and will be an iOS app written in Swift.
 ##	Views:
 ###		ID scanner:
 The purpose of the ID scanner is, simply put, to scan an appropriate ID and store the data. It should work with Driver's license, passport, and any other government-recognized form of photo ID. This is probably best implemented as a 3rd party library that uses the phone's built in camera.
@@ -19,7 +20,7 @@ The ID scanner, as indicated above, is probably best implemented as a third part
 The Face Scanner should scan a face, using Apple's built in framework. It should verify that it is, indeed, a face, and not just an image or imported photo. Then, it should use the data collected from the ID scan to compare the user's face against the face in the ID photo, verifying that they are, indeed, the same person.
 
 ###		KeyGen:
-The KeyGen is a tool that will generate the secure keys and send them to the network. It must use a secure protocol, such as RSA(least secure), DSA, or EDCSA (Most secure).
+The KeyGen is a tool that will generate the secure keys and send them to the network. It must use a secure protocol, such as RSA(least secure), DSA, or EDCSA (Most secure). This will be our communication channel with the blockchain; as a user generates a key, it will place a corresponding block on the chain with only the data for which that key is valid.
 
 Since we want the network to be our implemented blockchain, the keygen should broadcast the key to the network so that every node is up-to-date. In the interest of keeping our hashes unique, this may hash someone's unique info to prepend the key.
 
@@ -39,8 +40,18 @@ Identifying features?
 
 # Blockchain
 ##	What to include in each block:
-		User (hashed)
-		Key (hashed)
+	* Hash of previous block
+
+	* Encrypted user info (amount determined by key type)
+
+	* Hashed key
+
+	* Key expiration date
+		(once key is expired, we can effectively deprecate this block)
+
+	* Proof of work
+
+	* Timestamp
 
 Rather than search the entire blockchain to see if a key has been used before, each key will have an expiration, limiting the risk of unauthorized access and improving efficiency.
 ##	Communication:
@@ -49,6 +60,7 @@ Rather than search the entire blockchain to see if a key has been used before, e
 We are investigating several styles of blockchain network, such as Ethereum and Hyperledger. More info is coming.
 
 # Server
+The server will be written in Go, to support high concurrency (and it also happens to be the go-to blockchain language)
 ##	Public API/endpoints:
 While we work on developing the blockchain, or if we decide to need a server running to perform the proof-of-work, we will need some endpoints. These are:
 		Query: to query a key and see if any user is associated
