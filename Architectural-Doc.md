@@ -1,3 +1,5 @@
+![](https://github.com/tylerku/moi/blob/master/wiki-images/Architecture%20Moi%20-%20Page%201.png?raw=true)
+
 # UI
 The mobile app will be an interface written for the underlying technology, and will be an iOS app written in Swift.
 ##	Views:
